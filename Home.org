@@ -1,0 +1,3 @@
+Welcome to the ligature.el wiki!
+
+Please contribute your favorite ligature configurations here.
